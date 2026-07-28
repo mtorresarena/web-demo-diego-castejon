@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "company": "Diego Castejón e Hijos, S.L.",
+  "marker": "DIEGOCASTEJON-DEMO-20260728",
+  "site": "/root/repos/web-demo-diego-castejon",
+  "port": 46145,
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "http": 200,
+      "overflow": false,
+      "offscreen": [],
+      "broken": [],
+      "lazy": [],
+      "videoCount": 0,
+      "placeholders": [],
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "screenshots": [
+    "/root/repos/web-demo-diego-castejon/qa-report/review-desktop.png",
+    "/root/repos/web-demo-diego-castejon/qa-report/review-tablet.png",
+    "/root/repos/web-demo-diego-castejon/qa-report/review-mobile.png"
+  ],
+  "finished_at": "2026-07-28T17:49:59.416Z",
+  "next_step": "visual_review"
+}
